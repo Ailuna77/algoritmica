@@ -1,0 +1,16 @@
+# Binarios y ejecutables de C++
+*.exe
+*.out
+*.o
+*.obj
+
+# Directorios de entornos de desarrollo y editores
+.vscode/
+.idea/
+*.suo
+*.user
+*.aps
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
