@@ -1,4 +1,4 @@
-# Práctica en Papel: "Pensar antes de programar" (Actividad 9)
+# Práctica en Papel: "Pensar antes de programar" 
 
 **Institución:** E.E.S.T. N° 1 "Eduardo Ader" - Vicente López[cite: 33]  
 **Asignatura:** Laboratorio de Programación (LPR) - 5° Año[cite: 33]  
